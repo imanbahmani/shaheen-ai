@@ -1,0 +1,13 @@
+{
+  "model_path": "yolo26n.pt",
+  "confidence": 0.08,
+  "counting_line": [
+    [36, 814],
+    [1066, 815]
+  ],
+  "count_direction": "down",
+  "hand_cooldown": 8,
+  "obj_cooldown": 10,
+  "line_thickness": 50,
+  "merge_window": 12
+}
