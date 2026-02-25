@@ -26,7 +26,7 @@
 
 **🇬🇧** A computer vision system that counts checkout items using dual hand-tracking & object-tracking with intelligent deduplication — like a falcon that never loses sight of its prey.
 
-**🇮🇷** سیستم بینایی ماشین که با ترکیب ردیابی دست و ردیابی اشیا، کالاهای عبوری از صندوق فروشگاه را می‌شمارد — مثل شاهینی که هیچ طعمه‌ای از چشمش دور نمی‌ماند.
+** ** سیستم بینایی ماشین که با ترکیب ردیابی دست و ردیابی اشیا، کالاهای عبوری از صندوق فروشگاه را می‌شمارد — مثل شاهینی که هیچ طعمه‌ای از چشمش دور نمی‌ماند.
 
 </div>
 
@@ -45,7 +45,7 @@
 > **🇬🇧 English:**
 > What you see here is a **simplified open-source demo** for enthusiasts and developers who want to explore AI-powered checkout counting. The **Shaheen Professional Edition** is a fully custom-built, enterprise-grade system featuring **7 layers of combined AI** engineered for maximum accuracy. This demo is the trailer — the Pro Edition is the full movie.
 >
-> **🇮🇷 فارسی:**
+> **  فارسی:**
 > آنچه در این ریپازیتوری می‌بینید یک **نسخه دمو ساده‌شده** برای علاقه‌مندان و توسعه‌دهندگان است. **نسخه حرفه‌ای شاهین** به صورت **کاملاً اختصاصی** از صفر طراحی شده و با **۷ لایه هوش مصنوعی** ترکیبی، دقت شمارش را به حداکثر می‌رساند. این دمو تریلر فیلم است — نسخه حرفه‌ای، خود فیلم کامل.
 >
 > <br>
@@ -95,7 +95,7 @@ Shaheen uses a **dual-system architecture** for maximum item counting accuracy:
 </td>
 <td width="50%">
 
-### 🇮🇷 فارسی
+###   فارسی
 
 شاهین از **معماری دوگانه** برای رسیدن به حداکثر دقت شمارش استفاده می‌کند:
 
@@ -262,7 +262,7 @@ python main.py --source 0 --output result.mp4
 </td>
 <td width="50%">
 
-**🇮🇷** با اجرای `--configure` اولین فریم نمایش داده می‌شود. با **کلیک دو نقطه** خط شمارش را مشخص کنید. تنظیمات در `config.json` ذخیره می‌شود. با **ESC** رد کنید.
+** ** با اجرای `--configure` اولین فریم نمایش داده می‌شود. با **کلیک دو نقطه** خط شمارش را مشخص کنید. تنظیمات در `config.json` ذخیره می‌شود. با **ESC** رد کنید.
 
 </td>
 </tr>
@@ -318,7 +318,7 @@ If hand + object crossings occur within `merge_window` frames, only **one** item
 </td>
 <td width="50%">
 
-### 🇮🇷 فارسی
+###   فارسی
 
 **سیستم ۱ — ردیابی دست:**
 بزرگترین باکس `person` (کلاس ۰) به عنوان «دست» استفاده می‌شود. وقتی مرکز آن از خط شمارش عبور کند، رویداد ثبت می‌شود.
@@ -363,7 +363,7 @@ shaheen-ai/
 
 > **🇬🇧 Why Segmentation?** When items are adjacent, detection gives one large box. Segmentation separates each item at pixel level.
 >
-> **🇮🇷 چرا Segmentation؟** وقتی دو کالا کنار هم باشند، Detection یک باکس بزرگ می‌دهد. اما Segmentation مرز دقیق هر کالا را پیکسلی جدا می‌کند.
+> **  چرا Segmentation؟** وقتی دو کالا کنار هم باشند، Detection یک باکس بزرگ می‌دهد. اما Segmentation مرز دقیق هر کالا را پیکسلی جدا می‌کند.
 
 <br>
 
@@ -389,7 +389,7 @@ shaheen-ai/
 </td>
 <td width="50%">
 
-**🇮🇷** کلاس `MockPOS` را با اتصال واقعی جایگزین کنید:
+** ** کلاس `MockPOS` را با اتصال واقعی جایگزین کنید:
 
 </td>
 </tr>
